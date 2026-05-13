@@ -3,11 +3,101 @@
     "title": "LKSaaS",
     "description": "严格参考 MkSaaS 终态架构构建的生产级 SaaS 模板。"
   },
-  "navigation": {},
-  "footer": {},
-  "pricing": {},
-  "credits": {},
-  "auth": {},
-  "dashboard": {},
-  "admin": {}
+  "home": {
+    "eyebrow": "LKSaaS",
+    "title": "生产级 SaaS 工程基座",
+    "description": "当前代码库正在按 MkSaaS 风格终态架构构建，覆盖 provider 边界、内容系统、身份验证、支付、积分、后台任务和部署准备。"
+  },
+  "navigation": {
+    "home": "首页",
+    "about": "关于",
+    "pricing": "价格",
+    "contact": "联系",
+    "changelog": "更新日志",
+    "blog": "博客",
+    "docs": "文档"
+  },
+  "footer": {
+    "sections": {
+      "product": "产品",
+      "company": "公司",
+      "legal": "法律"
+    },
+    "privacyPolicy": "隐私政策",
+    "termsOfService": "服务条款",
+    "refundPolicy": "退款政策",
+    "newsletter": {
+      "title": "Newsletter",
+      "description": "获取产品更新和实现记录。"
+    },
+    "social": {
+      "github": "GitHub",
+      "x": "X",
+      "discord": "Discord"
+    }
+  },
+  "pricing": {
+    "title": "价格",
+    "plans": {
+      "free": {
+        "name": "免费版",
+        "description": "从核心 SaaS 工作流开始。",
+        "cta": "免费开始",
+        "features": {
+          "primary": "基础仪表盘访问",
+          "secondary": "初始积分"
+        }
+      },
+      "pro": {
+        "name": "专业版",
+        "description": "使用支付、积分和生产模块扩展业务。",
+        "cta": "升级",
+        "features": {
+          "primary": "订阅支付",
+          "secondary": "更多积分"
+        }
+      }
+    }
+  },
+  "credits": {
+    "title": "积分",
+    "packages": {
+      "starter": {
+        "name": "入门积分包",
+        "description": "适合早期使用的积分包。",
+        "cta": "购买积分"
+      },
+      "growth": {
+        "name": "增长积分包",
+        "description": "适合生产负载的更大积分包。",
+        "cta": "购买积分"
+      }
+    }
+  },
+  "auth": {
+    "signIn": "登录",
+    "signUp": "注册",
+    "signOut": "退出登录",
+    "forgotPassword": "忘记密码",
+    "resetPassword": "重置密码",
+    "verifyEmail": "验证邮箱"
+  },
+  "dashboard": {
+    "navigation": {
+      "overview": "概览",
+      "profile": "个人资料",
+      "billing": "账单",
+      "apiKeys": "API Keys",
+      "credits": "积分"
+    }
+  },
+  "admin": {
+    "navigation": {
+      "overview": "后台",
+      "users": "用户",
+      "payments": "支付",
+      "credits": "积分",
+      "settings": "设置"
+    }
+  }
 }

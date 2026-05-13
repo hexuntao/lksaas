@@ -3,11 +3,101 @@
     "title": "LKSaaS",
     "description": "A production SaaS template aligned with the MkSaaS final architecture."
   },
-  "navigation": {},
-  "footer": {},
-  "pricing": {},
-  "credits": {},
-  "auth": {},
-  "dashboard": {},
-  "admin": {}
+  "home": {
+    "eyebrow": "LKSaaS",
+    "title": "Production SaaS foundation",
+    "description": "This codebase is being built as a strict MkSaaS-style architecture replica with provider boundaries, content systems, authentication, billing, credits, jobs, and deployment readiness."
+  },
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "changelog": "Changelog",
+    "blog": "Blog",
+    "docs": "Docs"
+  },
+  "footer": {
+    "sections": {
+      "product": "Product",
+      "company": "Company",
+      "legal": "Legal"
+    },
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "refundPolicy": "Refund Policy",
+    "newsletter": {
+      "title": "Newsletter",
+      "description": "Get product updates and implementation notes."
+    },
+    "social": {
+      "github": "GitHub",
+      "x": "X",
+      "discord": "Discord"
+    }
+  },
+  "pricing": {
+    "title": "Pricing",
+    "plans": {
+      "free": {
+        "name": "Free",
+        "description": "Start with the core SaaS workflow.",
+        "cta": "Start free",
+        "features": {
+          "primary": "Basic dashboard access",
+          "secondary": "Starter credits"
+        }
+      },
+      "pro": {
+        "name": "Pro",
+        "description": "Scale with billing, credits, and production modules.",
+        "cta": "Upgrade",
+        "features": {
+          "primary": "Subscription billing",
+          "secondary": "Expanded credits"
+        }
+      }
+    }
+  },
+  "credits": {
+    "title": "Credits",
+    "packages": {
+      "starter": {
+        "name": "Starter credits",
+        "description": "A focused credit package for early usage.",
+        "cta": "Buy credits"
+      },
+      "growth": {
+        "name": "Growth credits",
+        "description": "A larger package for production workloads.",
+        "cta": "Buy credits"
+      }
+    }
+  },
+  "auth": {
+    "signIn": "Sign in",
+    "signUp": "Sign up",
+    "signOut": "Sign out",
+    "forgotPassword": "Forgot password",
+    "resetPassword": "Reset password",
+    "verifyEmail": "Verify email"
+  },
+  "dashboard": {
+    "navigation": {
+      "overview": "Overview",
+      "profile": "Profile",
+      "billing": "Billing",
+      "apiKeys": "API keys",
+      "credits": "Credits"
+    }
+  },
+  "admin": {
+    "navigation": {
+      "overview": "Admin",
+      "users": "Users",
+      "payments": "Payments",
+      "credits": "Credits",
+      "settings": "Settings"
+    }
+  }
 }
