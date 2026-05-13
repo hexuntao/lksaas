@@ -68,8 +68,10 @@ function hasSessionCookie(request: NextRequest) {
   );
 }
 
-function hasAdminRole(request: NextRequest) {
-  return request.cookies.get(ROLE_COOKIE_NAME)?.value === "admin";
+function hasKnownNonAdminRole(request: NextRequest) {
+  const role = request.cookies.get(ROLE_COOKIE_NAME)?.value;
+
+  return Boolean(role && role !== "admin");
 }
 
 function startsWithAnyRoute(pathname: string, prefixes: readonly string[]) {
@@ -130,8 +132,8 @@ export function middleware(request: NextRequest) {
     return NextResponse.redirect(signInUrl);
   }
 
-  // middleware 只做高层流量保护；真实权限后续仍要在服务端组件和 Route Handler 中复验。
-  if (isAdminRoute && !hasAdminRole(request)) {
+  // middleware 只能读取轻量 cookie；后台页面和 action 会继续用 Better Auth session 做强校验。
+  if (isAdminRoute && hasKnownNonAdminRole(request)) {
     return NextResponse.redirect(
       buildRedirectUrl(request, withLocale(preferredLocale, Routes.Dashboard)),
     );

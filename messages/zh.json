@@ -146,6 +146,31 @@
       "payments": "支付",
       "credits": "积分",
       "settings": "设置"
+    },
+    "users": {
+      "title": "用户管理",
+      "description": "管理用户角色、账号状态、订阅可见信息和积分余额。",
+      "searchPlaceholder": "搜索邮箱或姓名",
+      "search": "搜索",
+      "resultCount": "共 {total} 个用户",
+      "table": {
+        "email": "用户",
+        "role": "角色",
+        "status": "状态",
+        "subscription": "订阅",
+        "credits": "积分",
+        "createdAt": "创建时间",
+        "verified": "已验证",
+        "unverified": "未验证",
+        "banned": "已封禁",
+        "active": "正常",
+        "noSubscription": "无",
+        "saveRole": "保存",
+        "ban": "封禁",
+        "unban": "解封",
+        "banReasonPlaceholder": "原因",
+        "empty": "未找到用户。"
+      }
     }
   }
 }

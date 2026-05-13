@@ -13,8 +13,8 @@ goal:
       - "当前继续维护 docs/goals/mksaas-final-replica 下的目标、状态和 receipt 文件。"
 
 current_task:
-  id: TASK-010
-  title: "建立 Better Auth 身份验证基础"
+  id: TASK-011
+  title: "建立后台用户管理基础"
   status: ready_to_commit
 
 completed_tasks:
@@ -27,6 +27,7 @@ completed_tasks:
   - TASK-007
   - TASK-008
   - TASK-009
+  - TASK-010
 
 blocked_tasks: []
 
@@ -262,7 +263,7 @@ tasks:
     commit_hash: "67416ef"
   TASK-010:
     title: "建立 Better Auth 身份验证基础"
-    status: ready_to_commit
+    status: completed
     modified_files:
       - "package.json"
       - "pnpm-lock.yaml"
@@ -286,6 +287,31 @@ tasks:
       - "pnpm lint"
       - "pnpm build"
     verification_result: "通过。pnpm format、pnpm typecheck、pnpm lint、pnpm build 均通过；构建包含 /api/auth/[...all] 和 5 个认证页面；Next 16 middleware.ts 弃用提示仍为既有警告。"
+    commit_hash: "db8cc87"
+  TASK-011:
+    title: "建立后台用户管理基础"
+    status: ready_to_commit
+    modified_files:
+      - "package.json"
+      - "pnpm-lock.yaml"
+      - "src/lib/auth-session.ts"
+      - "src/db/queries/admin-users.ts"
+      - "src/actions/update-user-role.ts"
+      - "src/actions/update-user-ban.ts"
+      - "src/db/queries/index.ts"
+      - "src/components/dashboard/admin-users-table.tsx"
+      - "src/components/dashboard/protected-shell.tsx"
+      - "src/app/[locale]/(protected)/layout.tsx"
+      - "src/app/[locale]/(protected)/admin/users/page.tsx"
+      - "messages/en.json"
+      - "messages/zh.json"
+      - "src/middleware.ts"
+    verification_commands:
+      - "pnpm format"
+      - "pnpm typecheck"
+      - "pnpm lint"
+      - "pnpm build"
+    verification_result: "通过。pnpm format、pnpm typecheck、pnpm lint、pnpm build 均通过；构建新增 /[locale]/admin/users 动态后台页面；Next 16 middleware.ts 弃用提示仍为既有警告。"
     commit_hash: ""
 
 execution_log:
@@ -376,3 +402,12 @@ execution_log:
   - time: "2026-05-13"
     task: TASK-010
     message: "完成 Better Auth 服务端配置、客户端 helper、API route、认证页面和 API Key 插件 schema 映射，并通过 format、typecheck、lint、build 验证，等待提交。"
+  - time: "2026-05-13"
+    task: TASK-010
+    message: "已提交 TASK-010，提交哈希 db8cc87。"
+  - time: "2026-05-13"
+    task: TASK-011
+    message: "开始建立后台用户管理基础。"
+  - time: "2026-05-13"
+    task: TASK-011
+    message: "完成用户列表、搜索、角色修改、封禁/解封、订阅与积分展示边界，并通过 format、typecheck、lint、build 验证，等待提交。"

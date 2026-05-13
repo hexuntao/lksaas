@@ -146,6 +146,31 @@
       "payments": "Payments",
       "credits": "Credits",
       "settings": "Settings"
+    },
+    "users": {
+      "title": "Users",
+      "description": "Manage user roles, account status, subscription visibility, and credit balances.",
+      "searchPlaceholder": "Search email or name",
+      "search": "Search",
+      "resultCount": "{total} users",
+      "table": {
+        "email": "User",
+        "role": "Role",
+        "status": "Status",
+        "subscription": "Subscription",
+        "credits": "Credits",
+        "createdAt": "Created",
+        "verified": "Verified",
+        "unverified": "Unverified",
+        "banned": "Banned",
+        "active": "Active",
+        "noSubscription": "None",
+        "saveRole": "Save",
+        "ban": "Ban",
+        "unban": "Unban",
+        "banReasonPlaceholder": "Reason",
+        "empty": "No users found."
+      }
     }
   }
 }
