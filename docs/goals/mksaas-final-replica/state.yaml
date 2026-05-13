@@ -1,0 +1,130 @@
+goal:
+  slug: mksaas-final-replica
+  title: MkSaaS 终态复刻
+  status: active
+  source_document: "docs/MkSaaS 高保真复刻 - 终态落地方案.md"
+  goalbuddy:
+    cli_available: true
+    command: goalbuddy
+    native_goal_runtime_ready: false
+    fallback_mode: "手动维护 GoalBuddy 等价文件"
+    notes:
+      - "goalbuddy doctor 显示 Codex 原生 /goal runtime 未启用。"
+      - "当前继续维护 docs/goals/mksaas-final-replica 下的目标、状态和 receipt 文件。"
+
+current_task:
+  id: TASK-001
+  title: "仓库侦察与 GoalBuddy 初始化"
+  status: completing
+
+completed_tasks:
+  - TASK-001
+
+blocked_tasks: []
+
+tasks:
+  TASK-001:
+    title: "仓库侦察与 GoalBuddy 初始化"
+    status: completed
+    modified_files:
+      - "docs/goals/mksaas-final-replica/goal.md"
+      - "docs/goals/mksaas-final-replica/state.yaml"
+      - "docs/goals/mksaas-final-replica/notes/repo-scout.md"
+      - "docs/goals/mksaas-final-replica/notes/architecture-decisions.md"
+      - "docs/goals/mksaas-final-replica/notes/task-plan.md"
+      - "docs/goals/mksaas-final-replica/notes/receipts/TASK-001.md"
+    verification_commands:
+      - "goalbuddy check-update --json"
+      - "goalbuddy doctor --target codex --goal-ready"
+      - "git diff --check"
+      - "git status --short"
+      - "git diff --stat"
+    verification_result: "git diff --check 通过；goalbuddy check-update 成功；goalbuddy doctor 返回非零并报告 Codex 原生 /goal runtime 未启用，已记录为外部阻塞。"
+    commit_hash: "待提交"
+    commit_note: "Git 提交无法在同一提交内自包含最终 hash，提交后补录实际结果。"
+  TASK-002:
+    title: "初始化 Next.js 16 生产级工程基座"
+    status: pending
+    modified_files: []
+    verification_commands:
+      - "pnpm install"
+      - "pnpm format"
+      - "pnpm typecheck"
+      - "pnpm lint"
+      - "pnpm build"
+    verification_result: "待执行"
+    commit_hash: ""
+  TASK-003:
+    title: "建立 MkSaaS 复刻目录骨架"
+    status: pending
+    modified_files: []
+    verification_commands:
+      - "pnpm format"
+      - "pnpm typecheck"
+      - "pnpm lint"
+      - "pnpm build"
+    verification_result: "待执行"
+    commit_hash: ""
+  TASK-004:
+    title: "建立 routes、middleware、config 基础体系"
+    status: pending
+    modified_files: []
+    verification_commands:
+      - "pnpm format"
+      - "pnpm typecheck"
+      - "pnpm lint"
+      - "pnpm build"
+    verification_result: "待执行"
+    commit_hash: ""
+  TASK-005:
+    title: "建立 next-intl 国际化体系"
+    status: pending
+    modified_files: []
+    verification_commands:
+      - "pnpm format"
+      - "pnpm typecheck"
+      - "pnpm lint"
+      - "pnpm build"
+    verification_result: "待执行"
+    commit_hash: ""
+  TASK-006:
+    title: "建立 Fumadocs 内容系统"
+    status: pending
+    modified_files: []
+    verification_commands:
+      - "pnpm format"
+      - "pnpm typecheck"
+      - "pnpm lint"
+      - "pnpm build"
+    verification_result: "待执行"
+    commit_hash: ""
+  TASK-007:
+    title: "使用 Base UI 建立基础组件抽象"
+    status: pending
+    modified_files: []
+    verification_commands:
+      - "pnpm format"
+      - "pnpm typecheck"
+      - "pnpm lint"
+      - "pnpm build"
+    verification_result: "待执行"
+    commit_hash: ""
+  TASK-008:
+    title: "增加 Mastra AI 预留接入层"
+    status: pending
+    modified_files: []
+    verification_commands:
+      - "pnpm format"
+      - "pnpm typecheck"
+      - "pnpm lint"
+      - "pnpm build"
+    verification_result: "待执行"
+    commit_hash: ""
+
+execution_log:
+  - time: "2026-05-13"
+    task: TASK-001
+    message: "开始扫描仓库并读取 MkSaaS 终态复刻落地方案。"
+  - time: "2026-05-13"
+    task: TASK-001
+    message: "完成 GoalBuddy 等价文件初始化，等待提交。"
