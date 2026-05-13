@@ -13,8 +13,8 @@ goal:
       - "当前继续维护 docs/goals/mksaas-final-replica 下的目标、状态和 receipt 文件。"
 
 current_task:
-  id: TASK-007
-  title: "使用 Base UI 建立基础组件抽象"
+  id: TASK-008
+  title: "增加 Mastra AI 预留接入层"
   status: completing
 
 completed_tasks:
@@ -25,6 +25,7 @@ completed_tasks:
   - TASK-005
   - TASK-006
   - TASK-007
+  - TASK-008
 
 blocked_tasks: []
 
@@ -217,17 +218,26 @@ tasks:
       - "pnpm lint"
       - "pnpm build"
     verification_result: "通过。pnpm format、pnpm typecheck、pnpm lint、pnpm build 均通过；pnpm why @radix-ui/react-dialog 和 pnpm why radix-ui 均无输出。"
-    commit_hash: ""
+    commit_hash: "90eccbc"
   TASK-008:
     title: "增加 Mastra AI 预留接入层"
-    status: pending
-    modified_files: []
+    status: completed
+    modified_files:
+      - "src/ai/index.ts"
+      - "src/ai/types.ts"
+      - "src/ai/provider/mastra.ts"
+      - "src/ai/provider/index.ts"
+      - "src/ai/agents/README.md"
+      - "src/ai/tools/README.md"
+      - "src/ai/workflows/README.md"
+      - "src/ai/runtime/README.md"
+      - "src/app/api/ai/route.ts"
     verification_commands:
       - "pnpm format"
       - "pnpm typecheck"
       - "pnpm lint"
       - "pnpm build"
-    verification_result: "待执行"
+    verification_result: "通过。pnpm format、pnpm typecheck、pnpm lint、pnpm build 均通过，构建包含 /api/ai 动态路由。"
     commit_hash: ""
 
 execution_log:
@@ -291,3 +301,12 @@ execution_log:
   - time: "2026-05-13"
     task: TASK-007
     message: "完成 Base UI 基础组件抽象并通过验证，等待提交。"
+  - time: "2026-05-13"
+    task: TASK-007
+    message: "已提交 TASK-007，提交哈希 90eccbc。"
+  - time: "2026-05-13"
+    task: TASK-008
+    message: "开始增加 Mastra AI 预留接入层。"
+  - time: "2026-05-13"
+    task: TASK-008
+    message: "完成 Mastra AI 预留层和关闭状态 API，占位验证通过，等待提交。"
