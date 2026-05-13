@@ -139,6 +139,31 @@
       "credits": "Credits"
     }
   },
+  "settings": {
+    "apiKeys": {
+      "title": "API keys",
+      "description": "Create and manage keys for server-to-server access.",
+      "createTitle": "Create key",
+      "createDescription": "A full key is shown once immediately after creation.",
+      "nameLabel": "Key name",
+      "namePlaceholder": "Production backend",
+      "createButton": "Create API key",
+      "creatingButton": "Creating",
+      "createdKeyTitle": "Copy this key now",
+      "createdKeyDescription": "The full secret will not be shown again after this page state is cleared.",
+      "listTitle": "Existing keys",
+      "listDescription": "Only masked keys are stored for display.",
+      "empty": "No API keys yet.",
+      "active": "Active",
+      "disabled": "Disabled",
+      "expiresAt": "Expires",
+      "neverExpires": "Never",
+      "lastRequest": "Last request",
+      "neverUsed": "Never used",
+      "delete": "Delete",
+      "errorPrefix": "Request failed: "
+    }
+  },
   "admin": {
     "navigation": {
       "overview": "Admin",

@@ -139,6 +139,31 @@
       "credits": "积分"
     }
   },
+  "settings": {
+    "apiKeys": {
+      "title": "API Keys",
+      "description": "创建和管理服务端访问密钥。",
+      "createTitle": "创建密钥",
+      "createDescription": "完整密钥只会在创建后立即展示一次。",
+      "nameLabel": "密钥名称",
+      "namePlaceholder": "生产后端",
+      "createButton": "创建 API Key",
+      "creatingButton": "创建中",
+      "createdKeyTitle": "立即保存此密钥",
+      "createdKeyDescription": "页面状态清空后不会再次展示完整密钥。",
+      "listTitle": "已有密钥",
+      "listDescription": "列表只展示脱敏后的密钥。",
+      "empty": "暂无 API Key。",
+      "active": "启用",
+      "disabled": "停用",
+      "expiresAt": "过期时间",
+      "neverExpires": "永不过期",
+      "lastRequest": "最近请求",
+      "neverUsed": "从未使用",
+      "delete": "删除",
+      "errorPrefix": "请求失败："
+    }
+  },
   "admin": {
     "navigation": {
       "overview": "后台",

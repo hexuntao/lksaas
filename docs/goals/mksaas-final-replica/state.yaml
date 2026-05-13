@@ -13,8 +13,8 @@ goal:
       - "当前继续维护 docs/goals/mksaas-final-replica 下的目标、状态和 receipt 文件。"
 
 current_task:
-  id: TASK-011
-  title: "建立后台用户管理基础"
+  id: TASK-012
+  title: "建立 API Keys 管理基础"
   status: ready_to_commit
 
 completed_tasks:
@@ -28,6 +28,7 @@ completed_tasks:
   - TASK-008
   - TASK-009
   - TASK-010
+  - TASK-011
 
 blocked_tasks: []
 
@@ -290,7 +291,7 @@ tasks:
     commit_hash: "db8cc87"
   TASK-011:
     title: "建立后台用户管理基础"
-    status: ready_to_commit
+    status: completed
     modified_files:
       - "package.json"
       - "pnpm-lock.yaml"
@@ -312,6 +313,28 @@ tasks:
       - "pnpm lint"
       - "pnpm build"
     verification_result: "通过。pnpm format、pnpm typecheck、pnpm lint、pnpm build 均通过；构建新增 /[locale]/admin/users 动态后台页面；Next 16 middleware.ts 弃用提示仍为既有警告。"
+    commit_hash: "5babe1f"
+  TASK-012:
+    title: "建立 API Keys 管理基础"
+    status: ready_to_commit
+    modified_files:
+      - "src/lib/auth-session.ts"
+      - "src/actions/create-api-key.ts"
+      - "src/actions/delete-api-key.ts"
+      - "src/components/settings/api-keys-manager.tsx"
+      - "src/app/[locale]/(protected)/settings/api-keys/page.tsx"
+      - "src/app/api/test/apikey/route.ts"
+      - "messages/en.json"
+      - "messages/zh.json"
+      - "docs/goals/mksaas-final-replica/notes/receipts/TASK-011.md"
+      - "docs/goals/mksaas-final-replica/notes/receipts/TASK-012.md"
+      - "docs/goals/mksaas-final-replica/state.yaml"
+    verification_commands:
+      - "pnpm format"
+      - "pnpm typecheck"
+      - "pnpm lint"
+      - "pnpm build"
+    verification_result: "通过。pnpm format、pnpm typecheck、pnpm lint、pnpm build 均通过；构建新增 /[locale]/settings/api-keys 和 /api/test/apikey 动态路由；Next 16 middleware.ts 弃用提示仍为既有警告。"
     commit_hash: ""
 
 execution_log:
@@ -411,3 +434,12 @@ execution_log:
   - time: "2026-05-13"
     task: TASK-011
     message: "完成用户列表、搜索、角色修改、封禁/解封、订阅与积分展示边界，并通过 format、typecheck、lint、build 验证，等待提交。"
+  - time: "2026-05-13"
+    task: TASK-011
+    message: "已提交 TASK-011，提交哈希 5babe1f。"
+  - time: "2026-05-13"
+    task: TASK-012
+    message: "开始建立 API Keys 管理基础。"
+  - time: "2026-05-13"
+    task: TASK-012
+    message: "完成 API Key 设置页、创建后一次性展示完整密钥、masked 列表、删除 action 和测试接口，并通过 format、typecheck、lint、build 验证，等待提交。"

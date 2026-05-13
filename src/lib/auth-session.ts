@@ -9,8 +9,18 @@ export async function getCurrentSession() {
   });
 }
 
-export async function requireAdminSession() {
+export async function requireUserSession() {
   const session = await getCurrentSession();
+
+  if (!session?.user) {
+    throw new Error("USER_SESSION_REQUIRED");
+  }
+
+  return session;
+}
+
+export async function requireAdminSession() {
+  const session = await requireUserSession();
 
   // middleware 只能做乐观流量保护，后台页面和 action 必须在服务端复验真实角色。
   if (
