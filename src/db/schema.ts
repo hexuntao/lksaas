@@ -123,21 +123,33 @@ export const apiKey = pgTable(
   "api_key",
   {
     id: text("id").primaryKey(),
-    userId: text("user_id")
+    configId: text("config_id").default("default").notNull(),
+    name: text("name"),
+    start: text("start"),
+    referenceId: text("reference_id")
       .notNull()
       .references(() => user.id, { onDelete: "cascade" }),
-    name: text("name").notNull(),
-    keyHash: text("key_hash").notNull(),
-    keyPrefix: text("key_prefix").notNull(),
-    lastFour: text("last_four").notNull(),
+    prefix: text("prefix"),
+    key: text("key").notNull(),
+    refillInterval: integer("refill_interval"),
+    refillAmount: integer("refill_amount"),
+    lastRefillAt: timestamp("last_refill_at", { withTimezone: true }),
     enabled: boolean("enabled").default(true).notNull(),
-    lastUsedAt: timestamp("last_used_at", { withTimezone: true }),
+    rateLimitEnabled: boolean("rate_limit_enabled").default(true).notNull(),
+    rateLimitTimeWindow: integer("rate_limit_time_window"),
+    rateLimitMax: integer("rate_limit_max"),
+    requestCount: integer("request_count").default(0).notNull(),
+    remaining: integer("remaining"),
+    lastRequest: timestamp("last_request", { withTimezone: true }),
     expiresAt: timestamp("expires_at", { withTimezone: true }),
+    permissions: text("permissions"),
+    metadata: text("metadata"),
     ...timestamps,
   },
   (table) => [
-    uniqueIndex("api_key_hash_unique").on(table.keyHash),
-    index("api_key_user_id_idx").on(table.userId),
+    index("api_key_config_id_idx").on(table.configId),
+    uniqueIndex("api_key_key_unique").on(table.key),
+    index("api_key_reference_id_idx").on(table.referenceId),
   ],
 );
 
@@ -330,6 +342,13 @@ export const userRelations = relations(user, ({ many, one }) => ({
   subscriptions: many(subscription),
   payments: many(payment),
   creditBalance: one(creditBalance),
+}));
+
+export const apiKeyRelations = relations(apiKey, ({ one }) => ({
+  user: one(user, {
+    fields: [apiKey.referenceId],
+    references: [user.id],
+  }),
 }));
 
 export const creditBalanceRelations = relations(creditBalance, ({ one }) => ({

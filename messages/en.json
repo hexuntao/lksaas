@@ -80,7 +80,55 @@
     "signOut": "Sign out",
     "forgotPassword": "Forgot password",
     "resetPassword": "Reset password",
-    "verifyEmail": "Verify email"
+    "verifyEmail": "Verify email",
+    "common": {
+      "nameLabel": "Name",
+      "emailLabel": "Email",
+      "passwordLabel": "Password",
+      "newPasswordLabel": "New password",
+      "tokenLabel": "Reset token",
+      "submittingLabel": "Submitting",
+      "errorMessage": "The request failed. Check the form and try again.",
+      "tokenMissingMessage": "A reset token is required.",
+      "socialDivider": "or continue with email",
+      "githubLabel": "Continue with GitHub",
+      "googleLabel": "Continue with Google",
+      "signInLink": "Back to sign in",
+      "signUpLink": "Create account",
+      "forgotPasswordLink": "Forgot password"
+    },
+    "pages": {
+      "signIn": {
+        "title": "Sign in",
+        "description": "Use your account credentials to continue.",
+        "submitLabel": "Sign in",
+        "successMessage": "Signed in."
+      },
+      "signUp": {
+        "title": "Create account",
+        "description": "Create an account with email or a supported provider.",
+        "submitLabel": "Create account",
+        "successMessage": "Account created."
+      },
+      "forgotPassword": {
+        "title": "Reset password",
+        "description": "Request a password reset link for your account.",
+        "submitLabel": "Send reset link",
+        "successMessage": "If the account exists, a reset link will be sent."
+      },
+      "resetPassword": {
+        "title": "Set new password",
+        "description": "Choose a new password for your account.",
+        "submitLabel": "Update password",
+        "successMessage": "Password updated."
+      },
+      "verifyEmail": {
+        "title": "Verify email",
+        "description": "Send a verification email to your account address.",
+        "submitLabel": "Send verification email",
+        "successMessage": "Verification email requested."
+      }
+    }
   },
   "dashboard": {
     "navigation": {

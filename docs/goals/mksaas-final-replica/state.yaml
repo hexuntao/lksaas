@@ -13,8 +13,8 @@ goal:
       - "当前继续维护 docs/goals/mksaas-final-replica 下的目标、状态和 receipt 文件。"
 
 current_task:
-  id: TASK-009
-  title: "建立 Drizzle PostgreSQL 数据库基础"
+  id: TASK-010
+  title: "建立 Better Auth 身份验证基础"
   status: ready_to_commit
 
 completed_tasks:
@@ -26,6 +26,7 @@ completed_tasks:
   - TASK-006
   - TASK-007
   - TASK-008
+  - TASK-009
 
 blocked_tasks: []
 
@@ -241,7 +242,7 @@ tasks:
     commit_hash: "dc8baba"
   TASK-009:
     title: "建立 Drizzle PostgreSQL 数据库基础"
-    status: ready_to_commit
+    status: completed
     modified_files:
       - "package.json"
       - "pnpm-lock.yaml"
@@ -258,6 +259,33 @@ tasks:
       - "pnpm lint"
       - "pnpm build"
     verification_result: "通过。pnpm format、pnpm typecheck、pnpm lint、pnpm build 均通过；构建仍提示 Next 16 middleware.ts 约定已弃用，这是既有兼容警告。"
+    commit_hash: "67416ef"
+  TASK-010:
+    title: "建立 Better Auth 身份验证基础"
+    status: ready_to_commit
+    modified_files:
+      - "package.json"
+      - "pnpm-lock.yaml"
+      - "src/db/schema.ts"
+      - "src/lib/auth.ts"
+      - "src/lib/auth-client.ts"
+      - "src/app/api/auth/[...all]/route.ts"
+      - "src/app/auth/auth-page-utils.ts"
+      - "src/app/auth/sign-in/page.tsx"
+      - "src/app/auth/sign-up/page.tsx"
+      - "src/app/auth/forgot-password/page.tsx"
+      - "src/app/auth/reset-password/page.tsx"
+      - "src/app/auth/verify-email/page.tsx"
+      - "src/components/auth/auth-page-shell.tsx"
+      - "src/components/auth/auth-action-card.tsx"
+      - "messages/en.json"
+      - "messages/zh.json"
+    verification_commands:
+      - "pnpm format"
+      - "pnpm typecheck"
+      - "pnpm lint"
+      - "pnpm build"
+    verification_result: "通过。pnpm format、pnpm typecheck、pnpm lint、pnpm build 均通过；构建包含 /api/auth/[...all] 和 5 个认证页面；Next 16 middleware.ts 弃用提示仍为既有警告。"
     commit_hash: ""
 
 execution_log:
@@ -339,3 +367,12 @@ execution_log:
   - time: "2026-05-13"
     task: TASK-009
     message: "完成 Drizzle schema、数据库连接、seed 入口和基础查询 helper，并通过 format、typecheck、lint、build 验证，等待提交。"
+  - time: "2026-05-13"
+    task: TASK-009
+    message: "已提交 TASK-009，提交哈希 67416ef。"
+  - time: "2026-05-13"
+    task: TASK-010
+    message: "开始建立 Better Auth 身份验证基础。"
+  - time: "2026-05-13"
+    task: TASK-010
+    message: "完成 Better Auth 服务端配置、客户端 helper、API route、认证页面和 API Key 插件 schema 映射，并通过 format、typecheck、lint、build 验证，等待提交。"
