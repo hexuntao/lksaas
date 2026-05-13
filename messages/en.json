@@ -1,0 +1,13 @@
+{
+  "metadata": {
+    "title": "LKSaaS",
+    "description": "A production SaaS template aligned with the MkSaaS final architecture."
+  },
+  "navigation": {},
+  "footer": {},
+  "pricing": {},
+  "credits": {},
+  "auth": {},
+  "dashboard": {},
+  "admin": {}
+}

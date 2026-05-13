@@ -13,13 +13,14 @@ goal:
       - "当前继续维护 docs/goals/mksaas-final-replica 下的目标、状态和 receipt 文件。"
 
 current_task:
-  id: TASK-002
-  title: "初始化 Next.js 16 生产级工程基座"
+  id: TASK-003
+  title: "建立 MkSaaS 复刻目录骨架"
   status: completing
 
 completed_tasks:
   - TASK-001
   - TASK-002
+  - TASK-003
 
 blocked_tasks: []
 
@@ -70,17 +71,38 @@ tasks:
       - "pnpm lint"
       - "pnpm build"
     verification_result: "通过。pnpm install 初次因不存在的 prettier-plugin-tailwindcss 版本失败，修正为 0.8.0 后安装成功；pnpm format、pnpm typecheck、pnpm lint、pnpm build 均通过。"
-    commit_hash: ""
+    commit_hash: "0f8b9ec"
   TASK-003:
     title: "建立 MkSaaS 复刻目录骨架"
-    status: pending
-    modified_files: []
+    status: completed
+    modified_files:
+      - "content/**/README.md"
+      - "messages/en.json"
+      - "messages/zh.json"
+      - "src/actions/README.md"
+      - "src/analytics/README.md"
+      - "src/assets/README.md"
+      - "src/components/README.md"
+      - "src/config/README.md"
+      - "src/db/README.md"
+      - "src/hooks/README.md"
+      - "src/i18n/README.md"
+      - "src/mail/README.md"
+      - "src/newsletter/README.md"
+      - "src/payment/README.md"
+      - "src/storage/README.md"
+      - "src/notifications/README.md"
+      - "src/jobs/README.md"
+      - "src/ai/README.md"
+      - "src/stores/README.md"
+      - "src/types/README.md"
+      - "drizzle/README.md"
     verification_commands:
       - "pnpm format"
       - "pnpm typecheck"
       - "pnpm lint"
       - "pnpm build"
-    verification_result: "待执行"
+    verification_result: "通过。pnpm format、pnpm typecheck、pnpm lint、pnpm build 均通过。"
     commit_hash: ""
   TASK-004:
     title: "建立 routes、middleware、config 基础体系"
@@ -154,3 +176,12 @@ execution_log:
   - time: "2026-05-13"
     task: TASK-002
     message: "完成工程基座实现并通过 format、typecheck、lint、build 验证，等待提交。"
+  - time: "2026-05-13"
+    task: TASK-002
+    message: "已提交 TASK-002，提交哈希 0f8b9ec。"
+  - time: "2026-05-13"
+    task: TASK-003
+    message: "开始建立 MkSaaS 复刻目录骨架。"
+  - time: "2026-05-13"
+    task: TASK-003
+    message: "完成目录骨架和职责说明，并通过 format、typecheck、lint、build 验证，等待提交。"
