@@ -1,0 +1,28 @@
+---
+title: 快速开始
+description: 初始化 SaaS 模板基座并理解模块边界。
+---
+
+## 基座
+
+当前文档区域由 Fumadocs MDX 驱动，并通过 App Router 渲染。
+
+<Callout>
+  Provider SDK 只能放在对应模块的 provider 目录中。页面和 MDX
+  文件不直接导入运行时 SDK。
+</Callout>
+
+## 结构
+
+<FileTree>{`src/
+  app/
+  config/
+  components/
+  db/
+  payment/
+  ai/`}</FileTree>
+
+## 安装
+
+<PackageInstall>{`pnpm install
+pnpm dev`}</PackageInstall>

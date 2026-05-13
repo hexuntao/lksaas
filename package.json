@@ -8,13 +8,17 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit",
+    "source:generate": "fumadocs-mdx",
+    "typecheck": "fumadocs-mdx && tsc --noEmit",
     "format": "prettier . --write",
     "format:check": "prettier . --check"
   },
   "dependencies": {
+    "@types/mdx": "^2.0.13",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
+    "fumadocs-core": "16.8.10",
+    "fumadocs-mdx": "15.0.4",
     "lucide-react": "1.14.0",
     "next": "16.2.6",
     "next-intl": "4.11.2",

@@ -1,0 +1,28 @@
+---
+title: Getting Started
+description: Set up the SaaS template foundation and understand the module boundaries.
+---
+
+## Foundation
+
+This documentation area is powered by Fumadocs MDX and rendered through the App Router.
+
+<Callout>
+  Provider SDKs belong in their module provider directories. Pages and MDX files
+  should not import runtime SDKs directly.
+</Callout>
+
+## Structure
+
+<FileTree>{`src/
+  app/
+  config/
+  components/
+  db/
+  payment/
+  ai/`}</FileTree>
+
+## Install
+
+<PackageInstall>{`pnpm install
+pnpm dev`}</PackageInstall>

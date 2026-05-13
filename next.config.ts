@@ -1,7 +1,11 @@
 import type { NextConfig } from "next";
+import { createMDX } from "fumadocs-mdx/next";
 import createNextIntlPlugin from "next-intl/plugin";
 
 const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
+const withMDX = createMDX({
+  configPath: "source.config.ts",
+});
 
 const nextConfig: NextConfig = {
   // 开启 typedRoutes 后，后续新增路由可以被 TypeScript 提前发现错误链接。
@@ -10,4 +14,4 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
 };
 
-export default withNextIntl(nextConfig);
+export default withNextIntl(withMDX(nextConfig));
