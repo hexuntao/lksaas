@@ -13,8 +13,8 @@ goal:
       - "当前继续维护 docs/goals/mksaas-final-replica 下的目标、状态和 receipt 文件。"
 
 current_task:
-  id: TASK-006
-  title: "建立 Fumadocs 内容系统"
+  id: TASK-007
+  title: "使用 Base UI 建立基础组件抽象"
   status: completing
 
 completed_tasks:
@@ -24,6 +24,7 @@ completed_tasks:
   - TASK-004
   - TASK-005
   - TASK-006
+  - TASK-007
 
 blocked_tasks: []
 
@@ -185,17 +186,37 @@ tasks:
       - "pnpm lint"
       - "pnpm build"
     verification_result: "通过。pnpm format、pnpm typecheck、pnpm lint、pnpm build 均通过；pnpm why @radix-ui/react-dialog 无输出，确认未引入该 Radix runtime。"
-    commit_hash: ""
+    commit_hash: "8468530"
   TASK-007:
     title: "使用 Base UI 建立基础组件抽象"
-    status: pending
-    modified_files: []
+    status: completed
+    modified_files:
+      - "package.json"
+      - "pnpm-lock.yaml"
+      - "src/components/ui/button.tsx"
+      - "src/components/ui/input.tsx"
+      - "src/components/ui/textarea.tsx"
+      - "src/components/ui/card.tsx"
+      - "src/components/ui/badge.tsx"
+      - "src/components/ui/label.tsx"
+      - "src/components/ui/dialog.tsx"
+      - "src/components/ui/dropdown-menu.tsx"
+      - "src/components/ui/popover.tsx"
+      - "src/components/ui/tooltip.tsx"
+      - "src/components/ui/tabs.tsx"
+      - "src/components/ui/select.tsx"
+      - "src/components/ui/checkbox.tsx"
+      - "src/components/ui/switch.tsx"
+      - "src/components/ui/radio-group.tsx"
+      - "src/components/ui/accordion.tsx"
+      - "src/components/ui/alert-dialog.tsx"
+      - "src/components/*/README.md"
     verification_commands:
       - "pnpm format"
       - "pnpm typecheck"
       - "pnpm lint"
       - "pnpm build"
-    verification_result: "待执行"
+    verification_result: "通过。pnpm format、pnpm typecheck、pnpm lint、pnpm build 均通过；pnpm why @radix-ui/react-dialog 和 pnpm why radix-ui 均无输出。"
     commit_hash: ""
   TASK-008:
     title: "增加 Mastra AI 预留接入层"
@@ -261,3 +282,12 @@ execution_log:
   - time: "2026-05-13"
     task: TASK-006
     message: "完成 Fumadocs headless 内容系统，并通过 format、typecheck、lint、build 验证，等待提交。"
+  - time: "2026-05-13"
+    task: TASK-006
+    message: "已提交 TASK-006，提交哈希 8468530。"
+  - time: "2026-05-13"
+    task: TASK-007
+    message: "开始使用 Base UI 建立基础组件抽象。"
+  - time: "2026-05-13"
+    task: TASK-007
+    message: "完成 Base UI 基础组件抽象并通过验证，等待提交。"
