@@ -13,12 +13,13 @@ goal:
       - "当前继续维护 docs/goals/mksaas-final-replica 下的目标、状态和 receipt 文件。"
 
 current_task:
-  id: TASK-001
-  title: "仓库侦察与 GoalBuddy 初始化"
+  id: TASK-002
+  title: "初始化 Next.js 16 生产级工程基座"
   status: completing
 
 completed_tasks:
   - TASK-001
+  - TASK-002
 
 blocked_tasks: []
 
@@ -40,19 +41,35 @@ tasks:
       - "git status --short"
       - "git diff --stat"
     verification_result: "git diff --check 通过；goalbuddy check-update 成功；goalbuddy doctor 返回非零并报告 Codex 原生 /goal runtime 未启用，已记录为外部阻塞。"
-    commit_hash: "待提交"
-    commit_note: "Git 提交无法在同一提交内自包含最终 hash，提交后补录实际结果。"
+    commit_hash: "bbc0738"
+    commit_note: "提交信息：docs(goal): 初始化 MkSaaS 终态复刻任务。"
   TASK-002:
     title: "初始化 Next.js 16 生产级工程基座"
-    status: pending
-    modified_files: []
+    status: completed
+    modified_files:
+      - "package.json"
+      - "next.config.ts"
+      - "tsconfig.json"
+      - "next-env.d.ts"
+      - "postcss.config.mjs"
+      - "eslint.config.mjs"
+      - "prettier.config.mjs"
+      - ".prettierignore"
+      - ".gitignore"
+      - "components.json"
+      - "env.example"
+      - "README.md"
+      - "src/app/layout.tsx"
+      - "src/app/page.tsx"
+      - "src/styles/globals.css"
+      - "src/lib/utils.ts"
     verification_commands:
       - "pnpm install"
       - "pnpm format"
       - "pnpm typecheck"
       - "pnpm lint"
       - "pnpm build"
-    verification_result: "待执行"
+    verification_result: "通过。pnpm install 初次因不存在的 prettier-plugin-tailwindcss 版本失败，修正为 0.8.0 后安装成功；pnpm format、pnpm typecheck、pnpm lint、pnpm build 均通过。"
     commit_hash: ""
   TASK-003:
     title: "建立 MkSaaS 复刻目录骨架"
@@ -128,3 +145,12 @@ execution_log:
   - time: "2026-05-13"
     task: TASK-001
     message: "完成 GoalBuddy 等价文件初始化，等待提交。"
+  - time: "2026-05-13"
+    task: TASK-001
+    message: "已提交 TASK-001，提交哈希 bbc0738。"
+  - time: "2026-05-13"
+    task: TASK-002
+    message: "开始初始化 Next.js 16 工程基座。"
+  - time: "2026-05-13"
+    task: TASK-002
+    message: "完成工程基座实现并通过 format、typecheck、lint、build 验证，等待提交。"
