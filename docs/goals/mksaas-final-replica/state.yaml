@@ -13,14 +13,15 @@ goal:
       - "当前继续维护 docs/goals/mksaas-final-replica 下的目标、状态和 receipt 文件。"
 
 current_task:
-  id: TASK-003
-  title: "建立 MkSaaS 复刻目录骨架"
+  id: TASK-004
+  title: "建立 routes、middleware、config 基础体系"
   status: completing
 
 completed_tasks:
   - TASK-001
   - TASK-002
   - TASK-003
+  - TASK-004
 
 blocked_tasks: []
 
@@ -103,17 +104,28 @@ tasks:
       - "pnpm lint"
       - "pnpm build"
     verification_result: "通过。pnpm format、pnpm typecheck、pnpm lint、pnpm build 均通过。"
-    commit_hash: ""
+    commit_hash: "c2db245"
   TASK-004:
     title: "建立 routes、middleware、config 基础体系"
-    status: pending
-    modified_files: []
+    status: completed
+    modified_files:
+      - "src/routes.ts"
+      - "src/middleware.ts"
+      - "src/config/types.ts"
+      - "src/config/website.tsx"
+      - "src/config/navbar-config.tsx"
+      - "src/config/footer-config.tsx"
+      - "src/config/sidebar-config.tsx"
+      - "src/config/avatar-config.tsx"
+      - "src/config/social-config.tsx"
+      - "src/config/price-config.tsx"
+      - "src/config/credits-config.tsx"
     verification_commands:
       - "pnpm format"
       - "pnpm typecheck"
       - "pnpm lint"
       - "pnpm build"
-    verification_result: "待执行"
+    verification_result: "通过。pnpm format、pnpm typecheck、pnpm lint、pnpm build 均通过；Next 16 构建提示 middleware.ts 约定已弃用，已记录为已知警告。"
     commit_hash: ""
   TASK-005:
     title: "建立 next-intl 国际化体系"
@@ -185,3 +197,12 @@ execution_log:
   - time: "2026-05-13"
     task: TASK-003
     message: "完成目录骨架和职责说明，并通过 format、typecheck、lint、build 验证，等待提交。"
+  - time: "2026-05-13"
+    task: TASK-003
+    message: "已提交 TASK-003，提交哈希 c2db245。"
+  - time: "2026-05-13"
+    task: TASK-004
+    message: "开始建立路由、中间件和配置体系。"
+  - time: "2026-05-13"
+    task: TASK-004
+    message: "完成路由、中间件和配置体系，并通过 format、typecheck、lint、build 验证，等待提交。"
